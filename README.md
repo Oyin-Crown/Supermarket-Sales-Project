@@ -25,6 +25,10 @@ The manager wanted to know:
 3. Made four charts: revenue by city, revenue by category, monthly revenue, category share
 4. Added City and Customer_Type slicers connected to every chart
 
+## Dashboard
+
+![Dashboard](Supermarket_dashboard.png)
+
 
 ## Key findings
 
